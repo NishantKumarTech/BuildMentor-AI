@@ -1,5 +1,5 @@
 # BuildMentor AI
-Independent interview MVP, not affiliated with Masters' Union.
+
 
 ## Local run (Windows)
 Open terminal in this folder:
