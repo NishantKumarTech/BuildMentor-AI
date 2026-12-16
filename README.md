@@ -19,4 +19,4 @@ Student input -> Streamlit -> Gemini planner (validated Plan schema) -> Gemini r
 Use the default RAG project idea, generate a plan, explain the architecture and review threshold, then ask the mentor why a retrieval system returns irrelevant chunks. Explain that AI scores are subjective and need human evaluation. Show the GitHub source and public URL only after deployment succeeds.
 
 ## Verification
-Test valid idea, empty input, missing/invalid API key, API quota errors, mentor question and JSON export. Test both review branches when possible. This source has not been live API tested or deployed by ChatGPT.
+Test valid idea, empty input, missing/invalid API key, API quota errors, mentor question and JSON export. Test both review branches when possible. 
