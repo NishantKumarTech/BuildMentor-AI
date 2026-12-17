@@ -19,7 +19,7 @@ class Review(BaseModel):
 
 st.set_page_config(page_title='BuildMentor AI', page_icon='🧠', layout='wide')
 st.title('BuildMentor AI')
-st.caption('Independent student project mentorship demo · Version 2')
+st.caption('Independent student project mentorship demo · Version 2.1')
 st.markdown('Turn a project idea into a practical roadmap, review its quality and get technical guidance.')
 key = os.getenv('GEMINI_API_KEY', '')
 if not key:
