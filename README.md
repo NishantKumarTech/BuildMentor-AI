@@ -107,6 +107,38 @@ This is a bounded agentic workflow rather than a fully autonomous multi-agent sy
 
 ---
 
+## Application Screenshots
+
+### 1. AI Project Planner
+
+Students enter their project idea, skill level and preferred timeline to generate a structured development plan.
+
+![AI Project Planner](screenshots/project-planner.png)
+
+### 2. Generated Project Roadmap
+
+A step-by-step development roadmap with milestones and implementation guidance.
+
+![Project Roadmap](screenshots/project-roadmap.png)
+
+### 3. AI Project Evaluation
+
+An AI-powered review dashboard highlighting project strengths, suggested improvements and indicative quality scores.
+
+![Project Evaluation](screenshots/project-evaluation.png)
+
+### 4. Technical Mentor
+
+Students can ask technical questions, submit code snippets and describe development errors.
+
+![Technical Mentor](screenshots/technical-mentor.png)
+
+### 5. Technical Guidance and Debugging
+
+AI-generated explanations, diagnostic steps and suggested solutions to technical problems.
+
+![Technical Guidance](screenshots/technical-guidance.png)
+
 ## Application Modules
 
 ### 1. Project Planner & Evaluator
